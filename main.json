@@ -1,0 +1,18 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const question = document.querySelector(".question");
+    const gif = document.querySelector(".gif");
+    const nextBtn = document.querySelector(".next-btn");
+
+    nextBtn.addEventListener("click", () => {
+        question.innerHTML = `🎉 Surprise!! 🎉<br><br>
+        I know this probably bukan apa yang you expect. 
+        I dah plan benda ni actually maybe tiga minggu before birthday you. 
+        Remember that one time you tanya, “bulan ni ada apa?” and I said I didn’t know? 
+        I’m sorry for that, i can hear the disapointment in ur voice. 
+        I had to say no sebab I memang ada plan untuk you. 
+        I hope this surprise can make up for what i did. ❤️`;
+
+        gif.src = "cake.gif"; // Replace with your GIF file
+        nextBtn.style.display = "none"; // Hide button after click
+    });
+});

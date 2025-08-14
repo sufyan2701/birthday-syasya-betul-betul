@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating balloons background -->
+<div class="balloons">
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+</div>
+
+<!-- Main surprise content -->
+<div class="wrapper">
+    <img src="picture1.gif.gif" class="gif" alt="Birthday GIF">
+    <h2 class="question">🎂 It’s your special day syasya! Ready for your surprise?🎁<br> tekan yes pls.. but before that try la tekan no tu </h2>
+    <div class="btn-container">
+        <button id="yes-btn" class="choice-btn yes">Yes</button>
+        <button id="no-btn" class="choice-btn no">No</button>
+    </div>
+
+    <div id="surprise-content" class="hidden fade-in">
+        <img src="picture2.gif" class="gif" alt="Surprise GIF">
+        <div id="surprise-message">
+            🎉 Surprise!! 🎉<br>
+            🎊 Woohoo! Happy Birthday, Syasya! 🎉<br><br>
+            I know this probably bukan apa yang you expect. 
+            I dah plan benda ni actually maybe tiga minggu before birthday you. 
+            Remember that one time you tanya, “bulan ni ada apa?” and I said I didn’t know? 
+            I’m sorry for that, i can hear the disapointment in ur voice. 
+            I had to say no sebab I memang ada plan untuk you. 
+            I hope this surprise can make up for what i did. ❤️
+        </div>
+        <button id="next-btn" class="choice-btn yes" style="margin-top: 20px;">Next</button>
+    </div>
+
+    <div id="final-message" class="hidden fade-in">
+    <div class="final-container-vertical">
+        <!-- Top Picture -->
+        <img src="picture5.jpg" alt="Top Picture" class="top-media" id="top-image">
+
+        <!-- First heartfelt message -->
+        <div id="heartfelt-message" class="heartfelt-box">
+            I hope today treats you as wonderfully as you deserve. You’re honestly one of the most amazing people I’ve ever met, 
+            and I’m really glad life let our paths cross. You make the world brighter just by being in it,  and I can only imagine 
+            how lucky someone would be to call you theirs.<br><br>
+        </div>
+
+        <!-- Next button below the box -->
+        <button id="final-next-btn" class="choice-btn yes" style="margin-top: 20px;">Next</button>
+    </div>
+</div>
+
+<!-- Second message section (hidden initially) -->
+<div id="extra-message" class="hidden fade-in">
+    <div class="final-container-vertical">
+        <!-- New GIF -->
+        <img src="picture4.gif" alt="Celebration GIF" class="top-media">
+
+        <!-- Styled message box (same as first) -->
+        <div id="second-heartfelt-message" class="heartfelt-box">
+            And I just want you to know that whatever you’re going through, you don’t have to face it alone. 
+            You deserve to feel safe, loved, and happy, and I’ll always be here to remind you of that.<br><br>
+            So here’s to you on your special day… and maybe.. just maybe, to a future where we share even more moments together. 😉💖
+        </div>
+        
+<!-- Finish button --> 
+<button id="finish-btn" class="choice-btn yes" style="margin-top: 20px;">Finish</button>
+    </div>
+</div>
+ 
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

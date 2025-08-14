@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #ffecd2, #fcb69f, #f6d365, #fda085);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.wrapper {
+    text-align: center;
+    max-width: 600px;
+}
+
+.gif {
+    max-width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.question {
+    text-align: center;
+    font-size: 1.2em;
+    color: #ff4d6d;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.choice-btn {
+    padding: 12px 25px;
+    font-size: 1.2em;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background 0.3s ease, transform 0.2s ease;
+    position: relative;
+}
+
+.yes {
+    background: #4CAF50;
+}
+.yes:hover {
+    background: #45a049;
+}
+
+.no {
+    background: #ff4d6d;
+}
+.no:hover {
+    background: #ff2e4c;
+}
+.hidden {
+    display: none;
+}
+
+#surprise-message {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #ff4d6d;
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.hidden {
+    display: none;
+}
+
+#surprise-content {
+    margin-top: 20px;
+}
+
+#surprise-message {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #ff4d6d;
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+#next-btn {
+    background: #4CAF50;
+    font-size: 1.1em;
+}
+#next-btn:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+#heartfelt-message {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #ff4d6d;
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.balloons {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Don't block clicks */
+    overflow: hidden;
+}
+
+.balloon {
+    position: absolute;
+    bottom: -150px;
+    width: 60px;
+    height: 80px;
+    background: radial-gradient(circle at 30% 30%, #ff4d6d, #d93c58);
+    border-radius: 50% 50% 45% 45%;
+    animation: floatUp 10s infinite ease-in;
+}
+
+.balloon:nth-child(1) {
+    left: 20%;
+    animation-delay: 0s;
+}
+.balloon:nth-child(2) {
+    left: 50%;
+    animation-delay: 2s;
+    background: radial-gradient(circle at 30% 30%, #f6d365, #d6b74c);
+}
+.balloon:nth-child(3) {
+    left: 80%;
+    animation-delay: 4s;
+    background: radial-gradient(circle at 30% 30%, #a3d8f4, #7bbcd4);
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-120vh); opacity: 0; }
+}
+.final-container-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.top-media {
+    max-width: 50%; /* reduced from 80% to 50% */
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+#heartfelt-message {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+}
+#final-next-btn {
+    display: block;
+    margin: 20px auto 0;
+    background: #4CAF50;
+}
+#final-next-btn:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.heartfelt-box {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #ff4d6d;
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+
+
+
